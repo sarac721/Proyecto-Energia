@@ -1,0 +1,1218 @@
+Entity,Code,Region,Code_region,Year,Solar Capacity
+Algeria,DZA,Africa,AFR,1996,0.0
+Algeria,DZA,Africa,AFR,1997,0.0
+Algeria,DZA,Africa,AFR,1998,0.0
+Algeria,DZA,Africa,AFR,1999,0.0
+Algeria,DZA,Africa,AFR,2000,0.0
+Algeria,DZA,Africa,AFR,2001,0.0
+Algeria,DZA,Africa,AFR,2002,0.0
+Algeria,DZA,Africa,AFR,2003,0.0
+Algeria,DZA,Africa,AFR,2004,0.0
+Algeria,DZA,Africa,AFR,2005,0.0
+Algeria,DZA,Africa,AFR,2006,0.0
+Algeria,DZA,Africa,AFR,2007,0.0
+Algeria,DZA,Africa,AFR,2008,0.0
+Algeria,DZA,Africa,AFR,2009,0.0
+Algeria,DZA,Africa,AFR,2010,0.0
+Algeria,DZA,Africa,AFR,2011,0.0
+Algeria,DZA,Africa,AFR,2012,0.0
+Algeria,DZA,Africa,AFR,2013,0.0
+Algeria,DZA,Africa,AFR,2014,0.0011
+Algeria,DZA,Africa,AFR,2015,0.0491
+Algeria,DZA,Africa,AFR,2016,0.2191
+Algeria,DZA,Africa,AFR,2017,0.4
+Algeria,DZA,Africa,AFR,2018,0.423
+Algeria,DZA,Africa,AFR,2019,0.423
+Algeria,DZA,Africa,AFR,2020,0.423
+Algeria,DZA,Africa,AFR,2021,0.423
+Argentina,ARG,America,AME,1996,0.0
+Argentina,ARG,America,AME,1997,0.0
+Argentina,ARG,America,AME,1998,0.0
+Argentina,ARG,America,AME,1999,0.0
+Argentina,ARG,America,AME,2000,2.5e-05
+Argentina,ARG,America,AME,2001,2.6e-05
+Argentina,ARG,America,AME,2002,2.6e-05
+Argentina,ARG,America,AME,2003,2.6e-05
+Argentina,ARG,America,AME,2004,2.6e-05
+Argentina,ARG,America,AME,2005,2.6e-05
+Argentina,ARG,America,AME,2006,2.6e-05
+Argentina,ARG,America,AME,2007,2.6e-05
+Argentina,ARG,America,AME,2008,2.6e-05
+Argentina,ARG,America,AME,2009,2.6e-05
+Argentina,ARG,America,AME,2010,2.6e-05
+Argentina,ARG,America,AME,2011,0.001252
+Argentina,ARG,America,AME,2012,0.006252
+Argentina,ARG,America,AME,2013,0.008257
+Argentina,ARG,America,AME,2014,0.008252
+Argentina,ARG,America,AME,2015,0.008618
+Argentina,ARG,America,AME,2016,0.008806
+Argentina,ARG,America,AME,2017,0.008806
+Argentina,ARG,America,AME,2018,0.191236
+Argentina,ARG,America,AME,2019,0.442111
+Argentina,ARG,America,AME,2020,0.764135
+Argentina,ARG,America,AME,2021,1.071366
+Australia,AUS,Oceania,OCE,1996,0.016
+Australia,AUS,Oceania,OCE,1997,0.019
+Australia,AUS,Oceania,OCE,1998,0.023
+Australia,AUS,Oceania,OCE,1999,0.025
+Australia,AUS,Oceania,OCE,2000,0.025
+Australia,AUS,Oceania,OCE,2001,0.029
+Australia,AUS,Oceania,OCE,2002,0.034
+Australia,AUS,Oceania,OCE,2003,0.039
+Australia,AUS,Oceania,OCE,2004,0.046
+Australia,AUS,Oceania,OCE,2005,0.052
+Australia,AUS,Oceania,OCE,2006,0.061
+Australia,AUS,Oceania,OCE,2007,0.07
+Australia,AUS,Oceania,OCE,2008,0.082
+Australia,AUS,Oceania,OCE,2009,0.329
+Australia,AUS,Oceania,OCE,2010,1.088
+Australia,AUS,Oceania,OCE,2011,2.47
+Australia,AUS,Oceania,OCE,2012,3.796
+Australia,AUS,Oceania,OCE,2013,4.565
+Australia,AUS,Oceania,OCE,2014,5.284
+Australia,AUS,Oceania,OCE,2015,5.9430000000000005
+Australia,AUS,Oceania,OCE,2016,6.686
+Australia,AUS,Oceania,OCE,2017,7.352
+Australia,AUS,Oceania,OCE,2018,8.623
+Australia,AUS,Oceania,OCE,2019,12.967
+Australia,AUS,Oceania,OCE,2020,17.342
+Australia,AUS,Oceania,OCE,2021,19.074
+Austria,AUT,Europe,EUR,1996,0.0017
+Austria,AUT,Europe,EUR,1997,0.0022
+Austria,AUT,Europe,EUR,1998,0.0029
+Austria,AUT,Europe,EUR,1999,0.0037
+Austria,AUT,Europe,EUR,2000,0.005
+Austria,AUT,Europe,EUR,2001,0.007
+Austria,AUT,Europe,EUR,2002,0.009
+Austria,AUT,Europe,EUR,2003,0.023
+Austria,AUT,Europe,EUR,2004,0.027
+Austria,AUT,Europe,EUR,2005,0.021018
+Austria,AUT,Europe,EUR,2006,0.022387
+Austria,AUT,Europe,EUR,2007,0.024238
+Austria,AUT,Europe,EUR,2008,0.03012
+Austria,AUT,Europe,EUR,2009,0.048915
+Austria,AUT,Europe,EUR,2010,0.088813
+Austria,AUT,Europe,EUR,2011,0.17407
+Austria,AUT,Europe,EUR,2012,0.337483
+Austria,AUT,Europe,EUR,2013,0.625974
+Austria,AUT,Europe,EUR,2014,0.785246
+Austria,AUT,Europe,EUR,2015,0.937098
+Austria,AUT,Europe,EUR,2016,1.096016
+Austria,AUT,Europe,EUR,2017,1.268971
+Austria,AUT,Europe,EUR,2018,1.455132
+Austria,AUT,Europe,EUR,2019,1.702093
+Austria,AUT,Europe,EUR,2020,2.042934
+Austria,AUT,Europe,EUR,2021,2.6919340000000003
+Belgium,BEL,Europe,EUR,1996,0.0
+Belgium,BEL,Europe,EUR,1997,0.0
+Belgium,BEL,Europe,EUR,1998,0.0
+Belgium,BEL,Europe,EUR,1999,0.0
+Belgium,BEL,Europe,EUR,2000,0.0
+Belgium,BEL,Europe,EUR,2001,0.0
+Belgium,BEL,Europe,EUR,2002,0.001
+Belgium,BEL,Europe,EUR,2003,0.001
+Belgium,BEL,Europe,EUR,2004,0.001
+Belgium,BEL,Europe,EUR,2005,0.002
+Belgium,BEL,Europe,EUR,2006,0.002
+Belgium,BEL,Europe,EUR,2007,0.02
+Belgium,BEL,Europe,EUR,2008,0.062
+Belgium,BEL,Europe,EUR,2009,0.386
+Belgium,BEL,Europe,EUR,2010,1.0066
+Belgium,BEL,Europe,EUR,2011,1.9786
+Belgium,BEL,Europe,EUR,2012,2.6466
+Belgium,BEL,Europe,EUR,2013,2.9016
+Belgium,BEL,Europe,EUR,2014,3.015
+Belgium,BEL,Europe,EUR,2015,3.1316
+Belgium,BEL,Europe,EUR,2016,3.3288
+Belgium,BEL,Europe,EUR,2017,3.6206
+Belgium,BEL,Europe,EUR,2018,4.0
+Belgium,BEL,Europe,EUR,2019,4.6366000000000005
+Belgium,BEL,Europe,EUR,2020,5.574800000000001
+Belgium,BEL,Europe,EUR,2021,6.584600000000001
+Brazil,BRA,America,AME,1996,0.0
+Brazil,BRA,America,AME,1997,0.0
+Brazil,BRA,America,AME,1998,0.0
+Brazil,BRA,America,AME,1999,0.0
+Brazil,BRA,America,AME,2000,0.0
+Brazil,BRA,America,AME,2001,3.6e-05
+Brazil,BRA,America,AME,2002,3.6e-05
+Brazil,BRA,America,AME,2003,0.000716
+Brazil,BRA,America,AME,2004,0.000718
+Brazil,BRA,America,AME,2005,0.000718
+Brazil,BRA,America,AME,2006,0.000718
+Brazil,BRA,America,AME,2007,0.000718
+Brazil,BRA,America,AME,2008,0.000764
+Brazil,BRA,America,AME,2009,0.0008139999999999
+Brazil,BRA,America,AME,2010,0.000854
+Brazil,BRA,America,AME,2011,0.006097
+Brazil,BRA,America,AME,2012,0.006608
+Brazil,BRA,America,AME,2013,0.012528
+Brazil,BRA,America,AME,2014,0.020697
+Brazil,BRA,America,AME,2015,0.045567
+Brazil,BRA,America,AME,2016,0.127789
+Brazil,BRA,America,AME,2017,1.206787
+Brazil,BRA,America,AME,2018,2.435022
+Brazil,BRA,America,AME,2019,4.613191
+Brazil,BRA,America,AME,2020,7.879157
+Brazil,BRA,America,AME,2021,13.054926
+Bulgaria,BGR,Europe,EUR,1996,0.0
+Bulgaria,BGR,Europe,EUR,1997,0.0
+Bulgaria,BGR,Europe,EUR,1998,0.0
+Bulgaria,BGR,Europe,EUR,1999,0.0
+Bulgaria,BGR,Europe,EUR,2000,0.0
+Bulgaria,BGR,Europe,EUR,2001,0.0
+Bulgaria,BGR,Europe,EUR,2002,0.0
+Bulgaria,BGR,Europe,EUR,2003,0.0
+Bulgaria,BGR,Europe,EUR,2004,0.0
+Bulgaria,BGR,Europe,EUR,2005,0.0
+Bulgaria,BGR,Europe,EUR,2006,0.0
+Bulgaria,BGR,Europe,EUR,2007,3e-05
+Bulgaria,BGR,Europe,EUR,2008,0.0001
+Bulgaria,BGR,Europe,EUR,2009,0.002
+Bulgaria,BGR,Europe,EUR,2010,0.025
+Bulgaria,BGR,Europe,EUR,2011,0.154
+Bulgaria,BGR,Europe,EUR,2012,1.013
+Bulgaria,BGR,Europe,EUR,2013,1.02
+Bulgaria,BGR,Europe,EUR,2014,1.026
+Bulgaria,BGR,Europe,EUR,2015,1.029
+Bulgaria,BGR,Europe,EUR,2016,1.028
+Bulgaria,BGR,Europe,EUR,2017,1.03557
+Bulgaria,BGR,Europe,EUR,2018,1.032679
+Bulgaria,BGR,Europe,EUR,2019,1.0479500000000002
+Bulgaria,BGR,Europe,EUR,2020,1.097357
+Bulgaria,BGR,Europe,EUR,2021,1.186357
+Canada,CAN,America,AME,1996,0.003
+Canada,CAN,America,AME,1997,0.003
+Canada,CAN,America,AME,1998,0.005
+Canada,CAN,America,AME,1999,0.006
+Canada,CAN,America,AME,2000,0.007
+Canada,CAN,America,AME,2001,0.009
+Canada,CAN,America,AME,2002,0.01
+Canada,CAN,America,AME,2003,0.012
+Canada,CAN,America,AME,2004,0.014
+Canada,CAN,America,AME,2005,0.018
+Canada,CAN,America,AME,2006,0.022
+Canada,CAN,America,AME,2007,0.029
+Canada,CAN,America,AME,2008,0.038
+Canada,CAN,America,AME,2009,0.107
+Canada,CAN,America,AME,2010,0.249
+Canada,CAN,America,AME,2011,0.628
+Canada,CAN,America,AME,2012,0.766
+Canada,CAN,America,AME,2013,1.21
+Canada,CAN,America,AME,2014,1.843
+Canada,CAN,America,AME,2015,2.519
+Canada,CAN,America,AME,2016,2.665
+Canada,CAN,America,AME,2017,2.932
+Canada,CAN,America,AME,2018,3.095
+Canada,CAN,America,AME,2019,3.327
+Canada,CAN,America,AME,2020,3.342
+Canada,CAN,America,AME,2021,3.6296
+Chile,CHL,America,AME,1996,0.0
+Chile,CHL,America,AME,1997,0.0
+Chile,CHL,America,AME,1998,0.0
+Chile,CHL,America,AME,1999,0.0
+Chile,CHL,America,AME,2000,0.0
+Chile,CHL,America,AME,2001,0.0
+Chile,CHL,America,AME,2002,0.0
+Chile,CHL,America,AME,2003,0.0
+Chile,CHL,America,AME,2004,0.0
+Chile,CHL,America,AME,2005,0.0
+Chile,CHL,America,AME,2006,0.0
+Chile,CHL,America,AME,2007,0.0
+Chile,CHL,America,AME,2008,0.0
+Chile,CHL,America,AME,2009,0.0
+Chile,CHL,America,AME,2010,0.0
+Chile,CHL,America,AME,2011,0.0
+Chile,CHL,America,AME,2012,0.002
+Chile,CHL,America,AME,2013,0.015
+Chile,CHL,America,AME,2014,0.221
+Chile,CHL,America,AME,2015,0.5760000000000001
+Chile,CHL,America,AME,2016,1.125
+Chile,CHL,America,AME,2017,1.809
+Chile,CHL,America,AME,2018,2.137
+Chile,CHL,America,AME,2019,2.653698
+Chile,CHL,America,AME,2020,3.205438
+Chile,CHL,America,AME,2021,4.360007
+China,CHN,Asia,ASI,1996,0.001
+China,CHN,Asia,ASI,1997,0.0025
+China,CHN,Asia,ASI,1998,0.005
+China,CHN,Asia,ASI,1999,0.01
+China,CHN,Asia,ASI,2000,0.033515
+China,CHN,Asia,ASI,2001,0.03802
+China,CHN,Asia,ASI,2002,0.05653
+China,CHN,Asia,ASI,2003,0.0665999999999999
+China,CHN,Asia,ASI,2004,0.0766
+China,CHN,Asia,ASI,2005,0.1412
+China,CHN,Asia,ASI,2006,0.1601999999999999
+China,CHN,Asia,ASI,2007,0.199
+China,CHN,Asia,ASI,2008,0.253
+China,CHN,Asia,ASI,2009,0.4148
+China,CHN,Asia,ASI,2010,1.0218
+China,CHN,Asia,ASI,2011,3.1078
+China,CHN,Asia,ASI,2012,6.7178
+China,CHN,Asia,ASI,2013,17.747799999999998
+China,CHN,Asia,ASI,2014,28.3878
+China,CHN,Asia,ASI,2015,43.5378
+China,CHN,Asia,ASI,2016,77.7878
+China,CHN,Asia,ASI,2017,130.80129
+China,CHN,Asia,ASI,2018,175.01586
+China,CHN,Asia,ASI,2019,204.5748
+China,CHN,Asia,ASI,2020,253.4178
+China,CHN,Asia,ASI,2021,306.4028
+Czechia,CZE,Europe,EUR,1996,0.0
+Czechia,CZE,Europe,EUR,1997,0.0
+Czechia,CZE,Europe,EUR,1998,0.0
+Czechia,CZE,Europe,EUR,1999,0.0
+Czechia,CZE,Europe,EUR,2000,0.0001
+Czechia,CZE,Europe,EUR,2001,0.0001
+Czechia,CZE,Europe,EUR,2002,0.0002
+Czechia,CZE,Europe,EUR,2003,0.0003
+Czechia,CZE,Europe,EUR,2004,0.0004
+Czechia,CZE,Europe,EUR,2005,0.0005859999999999
+Czechia,CZE,Europe,EUR,2006,0.000841
+Czechia,CZE,Europe,EUR,2007,0.003961
+Czechia,CZE,Europe,EUR,2008,0.0395
+Czechia,CZE,Europe,EUR,2009,0.4646
+Czechia,CZE,Europe,EUR,2010,1.727
+Czechia,CZE,Europe,EUR,2011,1.913
+Czechia,CZE,Europe,EUR,2012,2.022
+Czechia,CZE,Europe,EUR,2013,2.0635
+Czechia,CZE,Europe,EUR,2014,2.0674
+Czechia,CZE,Europe,EUR,2015,2.0749
+Czechia,CZE,Europe,EUR,2016,2.0679000000000003
+Czechia,CZE,Europe,EUR,2017,2.0695
+Czechia,CZE,Europe,EUR,2018,2.075072
+Czechia,CZE,Europe,EUR,2019,2.086424
+Czechia,CZE,Europe,EUR,2020,2.122711
+Czechia,CZE,Europe,EUR,2021,2.119211
+Denmark,DNK,Europe,EUR,1996,0.0
+Denmark,DNK,Europe,EUR,1997,0.0
+Denmark,DNK,Europe,EUR,1998,0.0
+Denmark,DNK,Europe,EUR,1999,0.0
+Denmark,DNK,Europe,EUR,2000,0.001
+Denmark,DNK,Europe,EUR,2001,0.001
+Denmark,DNK,Europe,EUR,2002,0.002
+Denmark,DNK,Europe,EUR,2003,0.002
+Denmark,DNK,Europe,EUR,2004,0.002
+Denmark,DNK,Europe,EUR,2005,0.003
+Denmark,DNK,Europe,EUR,2006,0.003
+Denmark,DNK,Europe,EUR,2007,0.003
+Denmark,DNK,Europe,EUR,2008,0.003
+Denmark,DNK,Europe,EUR,2009,0.005
+Denmark,DNK,Europe,EUR,2010,0.007
+Denmark,DNK,Europe,EUR,2011,0.017
+Denmark,DNK,Europe,EUR,2012,0.402
+Denmark,DNK,Europe,EUR,2013,0.5710000000000001
+Denmark,DNK,Europe,EUR,2014,0.607
+Denmark,DNK,Europe,EUR,2015,0.7821079999999999
+Denmark,DNK,Europe,EUR,2016,0.850953
+Denmark,DNK,Europe,EUR,2017,0.90635
+Denmark,DNK,Europe,EUR,2018,0.998
+Denmark,DNK,Europe,EUR,2019,1.08
+Denmark,DNK,Europe,EUR,2020,1.304294
+Denmark,DNK,Europe,EUR,2021,1.540294
+Egypt,EGY,Africa,AFR,1996,0.0001
+Egypt,EGY,Africa,AFR,1997,0.0001
+Egypt,EGY,Africa,AFR,1998,0.0001
+Egypt,EGY,Africa,AFR,1999,0.0001
+Egypt,EGY,Africa,AFR,2000,0.0001
+Egypt,EGY,Africa,AFR,2001,0.0005
+Egypt,EGY,Africa,AFR,2002,0.0006
+Egypt,EGY,Africa,AFR,2003,0.0006
+Egypt,EGY,Africa,AFR,2004,0.0006
+Egypt,EGY,Africa,AFR,2005,0.0006
+Egypt,EGY,Africa,AFR,2006,0.0006
+Egypt,EGY,Africa,AFR,2007,0.0007
+Egypt,EGY,Africa,AFR,2008,0.0009
+Egypt,EGY,Africa,AFR,2009,0.0013
+Egypt,EGY,Africa,AFR,2010,0.015
+Egypt,EGY,Africa,AFR,2011,0.015
+Egypt,EGY,Africa,AFR,2012,0.015
+Egypt,EGY,Africa,AFR,2013,0.015
+Egypt,EGY,Africa,AFR,2014,0.015
+Egypt,EGY,Africa,AFR,2015,0.016
+Egypt,EGY,Africa,AFR,2016,0.039
+Egypt,EGY,Africa,AFR,2017,0.16
+Egypt,EGY,Africa,AFR,2018,0.7442000000000001
+Egypt,EGY,Africa,AFR,2019,1.6272
+Egypt,EGY,Africa,AFR,2020,1.65539
+Egypt,EGY,Africa,AFR,2021,1.65539
+France,FRA,Europe,EUR,1996,0.004
+France,FRA,Europe,EUR,1997,0.006
+France,FRA,Europe,EUR,1998,0.008
+France,FRA,Europe,EUR,1999,0.009
+France,FRA,Europe,EUR,2000,0.007
+France,FRA,Europe,EUR,2001,0.007
+France,FRA,Europe,EUR,2002,0.008
+France,FRA,Europe,EUR,2003,0.009
+France,FRA,Europe,EUR,2004,0.011
+France,FRA,Europe,EUR,2005,0.013
+France,FRA,Europe,EUR,2006,0.015
+France,FRA,Europe,EUR,2007,0.026
+France,FRA,Europe,EUR,2008,0.08
+France,FRA,Europe,EUR,2009,0.277
+France,FRA,Europe,EUR,2010,1.044
+France,FRA,Europe,EUR,2011,3.003574
+France,FRA,Europe,EUR,2012,4.358754
+France,FRA,Europe,EUR,2013,5.277289
+France,FRA,Europe,EUR,2014,6.034418
+France,FRA,Europe,EUR,2015,7.137517
+France,FRA,Europe,EUR,2016,7.702081000000001
+France,FRA,Europe,EUR,2017,8.610437
+France,FRA,Europe,EUR,2018,9.672296
+France,FRA,Europe,EUR,2019,10.807874
+France,FRA,Europe,EUR,2020,12.022225
+France,FRA,Europe,EUR,2021,14.709225
+Germany,DEU,Europe,EUR,1996,0.028
+Germany,DEU,Europe,EUR,1997,0.042
+Germany,DEU,Europe,EUR,1998,0.054
+Germany,DEU,Europe,EUR,1999,0.07
+Germany,DEU,Europe,EUR,2000,0.114
+Germany,DEU,Europe,EUR,2001,0.195
+Germany,DEU,Europe,EUR,2002,0.26
+Germany,DEU,Europe,EUR,2003,0.435
+Germany,DEU,Europe,EUR,2004,1.105
+Germany,DEU,Europe,EUR,2005,2.056
+Germany,DEU,Europe,EUR,2006,2.899
+Germany,DEU,Europe,EUR,2007,4.17
+Germany,DEU,Europe,EUR,2008,6.12
+Germany,DEU,Europe,EUR,2009,10.564
+Germany,DEU,Europe,EUR,2010,18.004
+Germany,DEU,Europe,EUR,2011,25.914
+Germany,DEU,Europe,EUR,2012,34.075
+Germany,DEU,Europe,EUR,2013,36.708
+Germany,DEU,Europe,EUR,2014,37.898
+Germany,DEU,Europe,EUR,2015,39.222
+Germany,DEU,Europe,EUR,2016,40.677
+Germany,DEU,Europe,EUR,2017,42.291
+Germany,DEU,Europe,EUR,2018,45.156
+Germany,DEU,Europe,EUR,2019,48.912
+Germany,DEU,Europe,EUR,2020,53.719
+Germany,DEU,Europe,EUR,2021,58.459
+Greece,GRC,Europe,EUR,1996,0.0
+Greece,GRC,Europe,EUR,1997,0.0
+Greece,GRC,Europe,EUR,1998,0.0
+Greece,GRC,Europe,EUR,1999,0.0
+Greece,GRC,Europe,EUR,2000,0.0
+Greece,GRC,Europe,EUR,2001,0.001
+Greece,GRC,Europe,EUR,2002,0.001
+Greece,GRC,Europe,EUR,2003,0.001
+Greece,GRC,Europe,EUR,2004,0.001
+Greece,GRC,Europe,EUR,2005,0.001
+Greece,GRC,Europe,EUR,2006,0.005
+Greece,GRC,Europe,EUR,2007,0.009
+Greece,GRC,Europe,EUR,2008,0.012
+Greece,GRC,Europe,EUR,2009,0.046
+Greece,GRC,Europe,EUR,2010,0.202
+Greece,GRC,Europe,EUR,2011,0.612
+Greece,GRC,Europe,EUR,2012,1.536
+Greece,GRC,Europe,EUR,2013,2.579
+Greece,GRC,Europe,EUR,2014,2.596
+Greece,GRC,Europe,EUR,2015,2.604
+Greece,GRC,Europe,EUR,2016,2.604
+Greece,GRC,Europe,EUR,2017,2.6055300000000003
+Greece,GRC,Europe,EUR,2018,2.6515700000000004
+Greece,GRC,Europe,EUR,2019,2.833794
+Greece,GRC,Europe,EUR,2020,3.28772
+Greece,GRC,Europe,EUR,2021,3.53
+Honduras,HND,America,AME,1996,0.0
+Honduras,HND,America,AME,1997,0.0
+Honduras,HND,America,AME,1998,0.0
+Honduras,HND,America,AME,1999,0.001
+Honduras,HND,America,AME,2000,0.001599
+Honduras,HND,America,AME,2001,0.001804
+Honduras,HND,America,AME,2002,0.001975
+Honduras,HND,America,AME,2003,0.002128
+Honduras,HND,America,AME,2004,0.002376
+Honduras,HND,America,AME,2005,0.002668
+Honduras,HND,America,AME,2006,0.002872
+Honduras,HND,America,AME,2007,0.003228
+Honduras,HND,America,AME,2008,0.003228
+Honduras,HND,America,AME,2009,0.003512
+Honduras,HND,America,AME,2010,0.003728
+Honduras,HND,America,AME,2011,0.004479
+Honduras,HND,America,AME,2012,0.005156
+Honduras,HND,America,AME,2013,0.005156
+Honduras,HND,America,AME,2014,0.005156
+Honduras,HND,America,AME,2015,0.393156
+Honduras,HND,America,AME,2016,0.414156
+Honduras,HND,America,AME,2017,0.453786
+Honduras,HND,America,AME,2018,0.5136860000000001
+Honduras,HND,America,AME,2019,0.514
+Honduras,HND,America,AME,2020,0.514
+Honduras,HND,America,AME,2021,0.514
+Hungary,HUN,Europe,EUR,1996,0.0
+Hungary,HUN,Europe,EUR,1997,0.0
+Hungary,HUN,Europe,EUR,1998,0.0
+Hungary,HUN,Europe,EUR,1999,0.0
+Hungary,HUN,Europe,EUR,2000,0.0
+Hungary,HUN,Europe,EUR,2001,0.0
+Hungary,HUN,Europe,EUR,2002,0.0
+Hungary,HUN,Europe,EUR,2003,0.0
+Hungary,HUN,Europe,EUR,2004,0.0
+Hungary,HUN,Europe,EUR,2005,0.0
+Hungary,HUN,Europe,EUR,2006,0.0
+Hungary,HUN,Europe,EUR,2007,0.0004
+Hungary,HUN,Europe,EUR,2008,0.001
+Hungary,HUN,Europe,EUR,2009,0.001
+Hungary,HUN,Europe,EUR,2010,0.002
+Hungary,HUN,Europe,EUR,2011,0.004
+Hungary,HUN,Europe,EUR,2012,0.012
+Hungary,HUN,Europe,EUR,2013,0.035
+Hungary,HUN,Europe,EUR,2014,0.089
+Hungary,HUN,Europe,EUR,2015,0.172
+Hungary,HUN,Europe,EUR,2016,0.235
+Hungary,HUN,Europe,EUR,2017,0.344
+Hungary,HUN,Europe,EUR,2018,0.728
+Hungary,HUN,Europe,EUR,2019,1.4
+Hungary,HUN,Europe,EUR,2020,2.131
+Hungary,HUN,Europe,EUR,2021,2.131
+India,IND,Asia,ASI,1996,0.0
+India,IND,Asia,ASI,1997,0.0
+India,IND,Asia,ASI,1998,0.0
+India,IND,Asia,ASI,1999,0.0
+India,IND,Asia,ASI,2000,0.001084
+India,IND,Asia,ASI,2001,0.005535
+India,IND,Asia,ASI,2002,0.006705
+India,IND,Asia,ASI,2003,0.007885
+India,IND,Asia,ASI,2004,0.00781
+India,IND,Asia,ASI,2005,0.011567
+India,IND,Asia,ASI,2006,0.009603
+India,IND,Asia,ASI,2007,0.025099
+India,IND,Asia,ASI,2008,0.027723
+India,IND,Asia,ASI,2009,0.039362
+India,IND,Asia,ASI,2010,0.0653619999999999
+India,IND,Asia,ASI,2011,0.5633150000000001
+India,IND,Asia,ASI,2012,0.978582
+India,IND,Asia,ASI,2013,1.445827
+India,IND,Asia,ASI,2014,3.444008
+India,IND,Asia,ASI,2015,5.364984000000001
+India,IND,Asia,ASI,2016,9.650521
+India,IND,Asia,ASI,2017,17.923256000000002
+India,IND,Asia,ASI,2018,27.124598
+India,IND,Asia,ASI,2019,34.860906
+India,IND,Asia,ASI,2020,39.042656
+India,IND,Asia,ASI,2021,49.341508000000005
+Israel,ISR,Asia,ASI,1996,0.0
+Israel,ISR,Asia,ASI,1997,0.0003
+Israel,ISR,Asia,ASI,1998,0.0003
+Israel,ISR,Asia,ASI,1999,0.0004
+Israel,ISR,Asia,ASI,2000,0.0
+Israel,ISR,Asia,ASI,2001,0.0
+Israel,ISR,Asia,ASI,2002,0.0
+Israel,ISR,Asia,ASI,2003,0.0
+Israel,ISR,Asia,ASI,2004,0.0
+Israel,ISR,Asia,ASI,2005,0.001
+Israel,ISR,Asia,ASI,2006,0.0013
+Israel,ISR,Asia,ASI,2007,0.0018
+Israel,ISR,Asia,ASI,2008,0.003
+Israel,ISR,Asia,ASI,2009,0.0245
+Israel,ISR,Asia,ASI,2010,0.0699
+Israel,ISR,Asia,ASI,2011,0.1896999999999999
+Israel,ISR,Asia,ASI,2012,0.272
+Israel,ISR,Asia,ASI,2013,0.3768
+Israel,ISR,Asia,ASI,2014,0.5871000000000001
+Israel,ISR,Asia,ASI,2015,0.7657
+Israel,ISR,Asia,ASI,2016,0.8736
+Israel,ISR,Asia,ASI,2017,0.9823
+Israel,ISR,Asia,ASI,2018,1.2852
+Israel,ISR,Asia,ASI,2019,1.8074
+Israel,ISR,Asia,ASI,2020,2.23
+Israel,ISR,Asia,ASI,2021,2.313
+Italy,ITA,Europe,EUR,1996,0.016
+Italy,ITA,Europe,EUR,1997,0.017
+Italy,ITA,Europe,EUR,1998,0.018
+Italy,ITA,Europe,EUR,1999,0.018
+Italy,ITA,Europe,EUR,2000,0.019
+Italy,ITA,Europe,EUR,2001,0.02
+Italy,ITA,Europe,EUR,2002,0.022
+Italy,ITA,Europe,EUR,2003,0.026
+Italy,ITA,Europe,EUR,2004,0.031
+Italy,ITA,Europe,EUR,2005,0.034
+Italy,ITA,Europe,EUR,2006,0.045
+Italy,ITA,Europe,EUR,2007,0.11
+Italy,ITA,Europe,EUR,2008,0.483
+Italy,ITA,Europe,EUR,2009,1.264
+Italy,ITA,Europe,EUR,2010,3.592
+Italy,ITA,Europe,EUR,2011,13.131
+Italy,ITA,Europe,EUR,2012,16.785
+Italy,ITA,Europe,EUR,2013,18.185
+Italy,ITA,Europe,EUR,2014,18.594
+Italy,ITA,Europe,EUR,2015,18.901
+Italy,ITA,Europe,EUR,2016,19.283
+Italy,ITA,Europe,EUR,2017,19.682293
+Italy,ITA,Europe,EUR,2018,20.10759
+Italy,ITA,Europe,EUR,2019,20.865275
+Italy,ITA,Europe,EUR,2020,21.65004
+Italy,ITA,Europe,EUR,2021,22.69204
+Japan,JPN,Asia,ASI,1996,0.06
+Japan,JPN,Asia,ASI,1997,0.091
+Japan,JPN,Asia,ASI,1998,0.133
+Japan,JPN,Asia,ASI,1999,0.209
+Japan,JPN,Asia,ASI,2000,0.33
+Japan,JPN,Asia,ASI,2001,0.453
+Japan,JPN,Asia,ASI,2002,0.637
+Japan,JPN,Asia,ASI,2003,0.86
+Japan,JPN,Asia,ASI,2004,1.132
+Japan,JPN,Asia,ASI,2005,1.422
+Japan,JPN,Asia,ASI,2006,1.708
+Japan,JPN,Asia,ASI,2007,1.919
+Japan,JPN,Asia,ASI,2008,2.144
+Japan,JPN,Asia,ASI,2009,2.627
+Japan,JPN,Asia,ASI,2010,3.618
+Japan,JPN,Asia,ASI,2011,4.914
+Japan,JPN,Asia,ASI,2012,6.632000000000001
+Japan,JPN,Asia,ASI,2013,13.599
+Japan,JPN,Asia,ASI,2014,23.339
+Japan,JPN,Asia,ASI,2015,34.15
+Japan,JPN,Asia,ASI,2016,42.04
+Japan,JPN,Asia,ASI,2017,49.5
+Japan,JPN,Asia,ASI,2018,56.162
+Japan,JPN,Asia,ASI,2019,63.192
+Japan,JPN,Asia,ASI,2020,69.764
+Japan,JPN,Asia,ASI,2021,74.191
+Jordan,JOR,Asia,ASI,1996,0.0
+Jordan,JOR,Asia,ASI,1997,0.0
+Jordan,JOR,Asia,ASI,1998,0.0
+Jordan,JOR,Asia,ASI,1999,0.0
+Jordan,JOR,Asia,ASI,2000,1.5e-05
+Jordan,JOR,Asia,ASI,2001,1.5e-05
+Jordan,JOR,Asia,ASI,2002,1.5e-05
+Jordan,JOR,Asia,ASI,2003,1.5e-05
+Jordan,JOR,Asia,ASI,2004,1.5e-05
+Jordan,JOR,Asia,ASI,2005,1.5e-05
+Jordan,JOR,Asia,ASI,2006,1.5e-05
+Jordan,JOR,Asia,ASI,2007,1.5e-05
+Jordan,JOR,Asia,ASI,2008,1.5e-05
+Jordan,JOR,Asia,ASI,2009,1.5e-05
+Jordan,JOR,Asia,ASI,2010,1.5e-05
+Jordan,JOR,Asia,ASI,2011,4.29999999999e-05
+Jordan,JOR,Asia,ASI,2012,7.3e-05
+Jordan,JOR,Asia,ASI,2013,0.0001409999999999
+Jordan,JOR,Asia,ASI,2014,0.000236
+Jordan,JOR,Asia,ASI,2015,0.005557
+Jordan,JOR,Asia,ASI,2016,0.286593
+Jordan,JOR,Asia,ASI,2017,0.396588
+Jordan,JOR,Asia,ASI,2018,0.6996230000000001
+Jordan,JOR,Asia,ASI,2019,1.18567
+Jordan,JOR,Asia,ASI,2020,1.448375
+Jordan,JOR,Asia,ASI,2021,1.520575
+Malaysia,MYS,Asia,ASI,1996,0.0
+Malaysia,MYS,Asia,ASI,1997,0.0
+Malaysia,MYS,Asia,ASI,1998,0.0
+Malaysia,MYS,Asia,ASI,1999,0.0
+Malaysia,MYS,Asia,ASI,2000,0.0
+Malaysia,MYS,Asia,ASI,2001,0.0
+Malaysia,MYS,Asia,ASI,2002,0.0
+Malaysia,MYS,Asia,ASI,2003,0.0
+Malaysia,MYS,Asia,ASI,2004,0.0
+Malaysia,MYS,Asia,ASI,2005,0.0
+Malaysia,MYS,Asia,ASI,2006,0.0
+Malaysia,MYS,Asia,ASI,2007,0.00045
+Malaysia,MYS,Asia,ASI,2008,0.00054
+Malaysia,MYS,Asia,ASI,2009,0.00054
+Malaysia,MYS,Asia,ASI,2010,0.000544
+Malaysia,MYS,Asia,ASI,2011,0.000544
+Malaysia,MYS,Asia,ASI,2012,0.031584
+Malaysia,MYS,Asia,ASI,2013,0.138674
+Malaysia,MYS,Asia,ASI,2014,0.205388
+Malaysia,MYS,Asia,ASI,2015,0.266285
+Malaysia,MYS,Asia,ASI,2016,0.344108
+Malaysia,MYS,Asia,ASI,2017,0.393808
+Malaysia,MYS,Asia,ASI,2018,0.5450750000000001
+Malaysia,MYS,Asia,ASI,2019,0.893595
+Malaysia,MYS,Asia,ASI,2020,1.482597
+Malaysia,MYS,Asia,ASI,2021,1.786747
+Mexico,MEX,America,AME,1996,0.01
+Mexico,MEX,America,AME,1997,0.011
+Mexico,MEX,America,AME,1998,0.012
+Mexico,MEX,America,AME,1999,0.013
+Mexico,MEX,America,AME,2000,0.014
+Mexico,MEX,America,AME,2001,0.015
+Mexico,MEX,America,AME,2002,0.016
+Mexico,MEX,America,AME,2003,0.016
+Mexico,MEX,America,AME,2004,0.016
+Mexico,MEX,America,AME,2005,0.016
+Mexico,MEX,America,AME,2006,0.016
+Mexico,MEX,America,AME,2007,0.019
+Mexico,MEX,America,AME,2008,0.019
+Mexico,MEX,America,AME,2009,0.0251
+Mexico,MEX,America,AME,2010,0.0298
+Mexico,MEX,America,AME,2011,0.0424
+Mexico,MEX,America,AME,2012,0.0728
+Mexico,MEX,America,AME,2013,0.109
+Mexico,MEX,America,AME,2014,0.174
+Mexico,MEX,America,AME,2015,0.287
+Mexico,MEX,America,AME,2016,0.6326
+Mexico,MEX,America,AME,2017,1.12574
+Mexico,MEX,America,AME,2018,2.541
+Mexico,MEX,America,AME,2019,4.426208
+Mexico,MEX,America,AME,2020,5.149
+Mexico,MEX,America,AME,2021,7.026
+Morocco,MAR,Africa,AFR,1996,0.0
+Morocco,MAR,Africa,AFR,1997,0.0
+Morocco,MAR,Africa,AFR,1998,0.0
+Morocco,MAR,Africa,AFR,1999,0.0
+Morocco,MAR,Africa,AFR,2000,0.0067
+Morocco,MAR,Africa,AFR,2001,0.007
+Morocco,MAR,Africa,AFR,2002,0.0077
+Morocco,MAR,Africa,AFR,2003,0.0084
+Morocco,MAR,Africa,AFR,2004,0.0091
+Morocco,MAR,Africa,AFR,2005,0.01
+Morocco,MAR,Africa,AFR,2006,0.0108
+Morocco,MAR,Africa,AFR,2007,0.011945
+Morocco,MAR,Africa,AFR,2008,0.012845
+Morocco,MAR,Africa,AFR,2009,0.013445
+Morocco,MAR,Africa,AFR,2010,0.013545
+Morocco,MAR,Africa,AFR,2011,0.0141739999999999
+Morocco,MAR,Africa,AFR,2012,0.015174
+Morocco,MAR,Africa,AFR,2013,0.015174
+Morocco,MAR,Africa,AFR,2014,0.0196
+Morocco,MAR,Africa,AFR,2015,0.0198
+Morocco,MAR,Africa,AFR,2016,0.02187
+Morocco,MAR,Africa,AFR,2017,0.023895
+Morocco,MAR,Africa,AFR,2018,0.193895
+Morocco,MAR,Africa,AFR,2019,0.193903
+Morocco,MAR,Africa,AFR,2020,0.194
+Morocco,MAR,Africa,AFR,2021,0.2343
+Netherlands,NLD,Europe,EUR,1996,0.0007
+Netherlands,NLD,Europe,EUR,1997,0.001
+Netherlands,NLD,Europe,EUR,1998,0.001
+Netherlands,NLD,Europe,EUR,1999,0.005
+Netherlands,NLD,Europe,EUR,2000,0.013
+Netherlands,NLD,Europe,EUR,2001,0.021
+Netherlands,NLD,Europe,EUR,2002,0.026
+Netherlands,NLD,Europe,EUR,2003,0.046
+Netherlands,NLD,Europe,EUR,2004,0.05
+Netherlands,NLD,Europe,EUR,2005,0.051
+Netherlands,NLD,Europe,EUR,2006,0.053
+Netherlands,NLD,Europe,EUR,2007,0.054
+Netherlands,NLD,Europe,EUR,2008,0.059
+Netherlands,NLD,Europe,EUR,2009,0.069
+Netherlands,NLD,Europe,EUR,2010,0.09
+Netherlands,NLD,Europe,EUR,2011,0.149
+Netherlands,NLD,Europe,EUR,2012,0.287
+Netherlands,NLD,Europe,EUR,2013,0.65
+Netherlands,NLD,Europe,EUR,2014,1.007
+Netherlands,NLD,Europe,EUR,2015,1.526
+Netherlands,NLD,Europe,EUR,2016,2.135
+Netherlands,NLD,Europe,EUR,2017,2.911
+Netherlands,NLD,Europe,EUR,2018,4.6080000000000005
+Netherlands,NLD,Europe,EUR,2019,7.226
+Netherlands,NLD,Europe,EUR,2020,10.94972
+Netherlands,NLD,Europe,EUR,2021,14.249
+Pakistan,PAK,Asia,ASI,1996,0.0
+Pakistan,PAK,Asia,ASI,1997,0.0
+Pakistan,PAK,Asia,ASI,1998,0.0
+Pakistan,PAK,Asia,ASI,1999,0.0
+Pakistan,PAK,Asia,ASI,2000,0.0
+Pakistan,PAK,Asia,ASI,2001,0.0
+Pakistan,PAK,Asia,ASI,2002,0.0
+Pakistan,PAK,Asia,ASI,2003,0.0
+Pakistan,PAK,Asia,ASI,2004,0.0
+Pakistan,PAK,Asia,ASI,2005,0.0
+Pakistan,PAK,Asia,ASI,2006,0.0
+Pakistan,PAK,Asia,ASI,2007,0.00014
+Pakistan,PAK,Asia,ASI,2008,0.00114
+Pakistan,PAK,Asia,ASI,2009,0.00667
+Pakistan,PAK,Asia,ASI,2010,0.009275
+Pakistan,PAK,Asia,ASI,2011,0.018632
+Pakistan,PAK,Asia,ASI,2012,0.045783
+Pakistan,PAK,Asia,ASI,2013,0.100658
+Pakistan,PAK,Asia,ASI,2014,0.165363
+Pakistan,PAK,Asia,ASI,2015,0.265512
+Pakistan,PAK,Asia,ASI,2016,0.5895050000000001
+Pakistan,PAK,Asia,ASI,2017,0.6546989999999999
+Pakistan,PAK,Asia,ASI,2018,0.6791090000000001
+Pakistan,PAK,Asia,ASI,2019,0.763313
+Pakistan,PAK,Asia,ASI,2020,0.860313
+Pakistan,PAK,Asia,ASI,2021,1.0833130000000002
+Philippines,PHL,Asia,ASI,1996,0.0
+Philippines,PHL,Asia,ASI,1997,0.0
+Philippines,PHL,Asia,ASI,1998,0.0
+Philippines,PHL,Asia,ASI,1999,0.0
+Philippines,PHL,Asia,ASI,2000,0.0
+Philippines,PHL,Asia,ASI,2001,0.0
+Philippines,PHL,Asia,ASI,2002,0.0
+Philippines,PHL,Asia,ASI,2003,0.0
+Philippines,PHL,Asia,ASI,2004,0.002
+Philippines,PHL,Asia,ASI,2005,0.00202
+Philippines,PHL,Asia,ASI,2006,0.00202
+Philippines,PHL,Asia,ASI,2007,0.00202
+Philippines,PHL,Asia,ASI,2008,0.00202
+Philippines,PHL,Asia,ASI,2009,0.00202
+Philippines,PHL,Asia,ASI,2010,0.00202
+Philippines,PHL,Asia,ASI,2011,0.00202
+Philippines,PHL,Asia,ASI,2012,0.00202
+Philippines,PHL,Asia,ASI,2013,0.003047
+Philippines,PHL,Asia,ASI,2014,0.0277369999999999
+Philippines,PHL,Asia,ASI,2015,0.17255
+Philippines,PHL,Asia,ASI,2016,0.784145
+Philippines,PHL,Asia,ASI,2017,0.908376
+Philippines,PHL,Asia,ASI,2018,0.916961
+Philippines,PHL,Asia,ASI,2019,0.982246
+Philippines,PHL,Asia,ASI,2020,1.057881
+Philippines,PHL,Asia,ASI,2021,1.369734
+Poland,POL,Europe,EUR,1997,0.0
+Poland,POL,Europe,EUR,1998,0.0
+Poland,POL,Europe,EUR,1999,0.0
+Poland,POL,Europe,EUR,2000,0.0
+Poland,POL,Europe,EUR,2001,0.0
+Poland,POL,Europe,EUR,2002,0.0
+Poland,POL,Europe,EUR,2003,0.0
+Poland,POL,Europe,EUR,2004,0.0
+Poland,POL,Europe,EUR,2005,0.0
+Poland,POL,Europe,EUR,2006,0.0
+Poland,POL,Europe,EUR,2007,0.0
+Poland,POL,Europe,EUR,2008,0.0
+Poland,POL,Europe,EUR,2009,0.0
+Poland,POL,Europe,EUR,2010,0.0
+Poland,POL,Europe,EUR,2011,0.00111
+Poland,POL,Europe,EUR,2012,0.0013
+Poland,POL,Europe,EUR,2013,0.0023929999999999
+Poland,POL,Europe,EUR,2014,0.02715
+Poland,POL,Europe,EUR,2015,0.107777
+Poland,POL,Europe,EUR,2016,0.187247
+Poland,POL,Europe,EUR,2017,0.287091
+Poland,POL,Europe,EUR,2018,0.561976
+Poland,POL,Europe,EUR,2019,1.5392590000000002
+Poland,POL,Europe,EUR,2020,3.954963
+Poland,POL,Europe,EUR,2021,6.256754
+Portugal,PRT,Europe,EUR,1996,0.0004
+Portugal,PRT,Europe,EUR,1997,0.0005
+Portugal,PRT,Europe,EUR,1998,0.0006
+Portugal,PRT,Europe,EUR,1999,0.0009
+Portugal,PRT,Europe,EUR,2000,0.001
+Portugal,PRT,Europe,EUR,2001,0.001
+Portugal,PRT,Europe,EUR,2002,0.001
+Portugal,PRT,Europe,EUR,2003,0.002
+Portugal,PRT,Europe,EUR,2004,0.002
+Portugal,PRT,Europe,EUR,2005,0.002
+Portugal,PRT,Europe,EUR,2006,0.003
+Portugal,PRT,Europe,EUR,2007,0.024
+Portugal,PRT,Europe,EUR,2008,0.059
+Portugal,PRT,Europe,EUR,2009,0.115
+Portugal,PRT,Europe,EUR,2010,0.134
+Portugal,PRT,Europe,EUR,2011,0.172
+Portugal,PRT,Europe,EUR,2012,0.238
+Portugal,PRT,Europe,EUR,2013,0.296
+Portugal,PRT,Europe,EUR,2014,0.415
+Portugal,PRT,Europe,EUR,2015,0.447
+Portugal,PRT,Europe,EUR,2016,0.512824
+Portugal,PRT,Europe,EUR,2017,0.579236
+Portugal,PRT,Europe,EUR,2018,0.6674310000000001
+Portugal,PRT,Europe,EUR,2019,0.901438
+Portugal,PRT,Europe,EUR,2020,1.100292
+Portugal,PRT,Europe,EUR,2021,1.801292
+Romania,ROU,Europe,EUR,1996,0.0
+Romania,ROU,Europe,EUR,1997,0.0
+Romania,ROU,Europe,EUR,1998,0.0
+Romania,ROU,Europe,EUR,1999,0.0
+Romania,ROU,Europe,EUR,2000,0.0
+Romania,ROU,Europe,EUR,2001,0.0
+Romania,ROU,Europe,EUR,2002,0.0
+Romania,ROU,Europe,EUR,2003,0.0
+Romania,ROU,Europe,EUR,2004,0.0
+Romania,ROU,Europe,EUR,2005,0.0
+Romania,ROU,Europe,EUR,2006,0.0
+Romania,ROU,Europe,EUR,2007,0.0
+Romania,ROU,Europe,EUR,2008,0.0001
+Romania,ROU,Europe,EUR,2009,0.0001
+Romania,ROU,Europe,EUR,2010,0.0001
+Romania,ROU,Europe,EUR,2011,0.001
+Romania,ROU,Europe,EUR,2012,0.041
+Romania,ROU,Europe,EUR,2013,0.761
+Romania,ROU,Europe,EUR,2014,1.293
+Romania,ROU,Europe,EUR,2015,1.326
+Romania,ROU,Europe,EUR,2016,1.372
+Romania,ROU,Europe,EUR,2017,1.374129
+Romania,ROU,Europe,EUR,2018,1.38582
+Romania,ROU,Europe,EUR,2019,1.397705
+Romania,ROU,Europe,EUR,2020,1.382539
+Romania,ROU,Europe,EUR,2021,1.397539
+Russia,RUS,Europe,EUR,1996,0.0
+Russia,RUS,Europe,EUR,1997,0.0
+Russia,RUS,Europe,EUR,1998,0.0
+Russia,RUS,Europe,EUR,1999,0.0
+Russia,RUS,Europe,EUR,2000,0.0
+Russia,RUS,Europe,EUR,2001,0.0
+Russia,RUS,Europe,EUR,2002,0.0
+Russia,RUS,Europe,EUR,2003,0.0
+Russia,RUS,Europe,EUR,2004,0.0
+Russia,RUS,Europe,EUR,2005,0.0
+Russia,RUS,Europe,EUR,2006,0.0
+Russia,RUS,Europe,EUR,2007,0.0
+Russia,RUS,Europe,EUR,2008,0.0
+Russia,RUS,Europe,EUR,2009,0.0
+Russia,RUS,Europe,EUR,2010,1e-05
+Russia,RUS,Europe,EUR,2011,2.3e-05
+Russia,RUS,Europe,EUR,2012,9.3e-05
+Russia,RUS,Europe,EUR,2013,0.001259
+Russia,RUS,Europe,EUR,2014,0.005
+Russia,RUS,Europe,EUR,2015,0.06132
+Russia,RUS,Europe,EUR,2016,0.07632
+Russia,RUS,Europe,EUR,2017,0.22532
+Russia,RUS,Europe,EUR,2018,0.53532
+Russia,RUS,Europe,EUR,2019,1.27632
+Russia,RUS,Europe,EUR,2020,1.42782
+Russia,RUS,Europe,EUR,2021,1.66102
+Slovakia,SVK,Europe,EUR,1996,0.0
+Slovakia,SVK,Europe,EUR,1997,0.0
+Slovakia,SVK,Europe,EUR,1998,0.0
+Slovakia,SVK,Europe,EUR,1999,0.0
+Slovakia,SVK,Europe,EUR,2000,0.0
+Slovakia,SVK,Europe,EUR,2001,0.0
+Slovakia,SVK,Europe,EUR,2002,0.0
+Slovakia,SVK,Europe,EUR,2003,0.0
+Slovakia,SVK,Europe,EUR,2004,0.0
+Slovakia,SVK,Europe,EUR,2005,0.0
+Slovakia,SVK,Europe,EUR,2006,0.0
+Slovakia,SVK,Europe,EUR,2007,0.0
+Slovakia,SVK,Europe,EUR,2008,0.0
+Slovakia,SVK,Europe,EUR,2009,0.0
+Slovakia,SVK,Europe,EUR,2010,0.019
+Slovakia,SVK,Europe,EUR,2011,0.496
+Slovakia,SVK,Europe,EUR,2012,0.513
+Slovakia,SVK,Europe,EUR,2013,0.533
+Slovakia,SVK,Europe,EUR,2014,0.533
+Slovakia,SVK,Europe,EUR,2015,0.533
+Slovakia,SVK,Europe,EUR,2016,0.533
+Slovakia,SVK,Europe,EUR,2017,0.528
+Slovakia,SVK,Europe,EUR,2018,0.472
+Slovakia,SVK,Europe,EUR,2019,0.59
+Slovakia,SVK,Europe,EUR,2020,0.535
+Slovakia,SVK,Europe,EUR,2021,0.535
+South Africa,ZAF,Africa,AFR,1996,0.0
+South Africa,ZAF,Africa,AFR,1997,0.002
+South Africa,ZAF,Africa,AFR,1998,0.004
+South Africa,ZAF,Africa,AFR,1999,0.006
+South Africa,ZAF,Africa,AFR,2000,0.0
+South Africa,ZAF,Africa,AFR,2001,0.0
+South Africa,ZAF,Africa,AFR,2002,0.0
+South Africa,ZAF,Africa,AFR,2003,0.0
+South Africa,ZAF,Africa,AFR,2004,0.0
+South Africa,ZAF,Africa,AFR,2005,0.0
+South Africa,ZAF,Africa,AFR,2006,0.0
+South Africa,ZAF,Africa,AFR,2007,0.0
+South Africa,ZAF,Africa,AFR,2008,0.0
+South Africa,ZAF,Africa,AFR,2009,0.0
+South Africa,ZAF,Africa,AFR,2010,0.001959
+South Africa,ZAF,Africa,AFR,2011,0.005658
+South Africa,ZAF,Africa,AFR,2012,0.011303
+South Africa,ZAF,Africa,AFR,2013,0.261625
+South Africa,ZAF,Africa,AFR,2014,1.062901
+South Africa,ZAF,Africa,AFR,2015,1.251656
+South Africa,ZAF,Africa,AFR,2016,1.974026
+South Africa,ZAF,Africa,AFR,2017,3.14673
+South Africa,ZAF,Africa,AFR,2018,4.4009290000000005
+South Africa,ZAF,Africa,AFR,2019,4.404991
+South Africa,ZAF,Africa,AFR,2020,5.489578000000001
+South Africa,ZAF,Africa,AFR,2021,5.721095
+South Korea,KOR,Asia,ASI,1996,0.0
+South Korea,KOR,Asia,ASI,1997,0.0
+South Korea,KOR,Asia,ASI,1998,0.0
+South Korea,KOR,Asia,ASI,1999,0.0
+South Korea,KOR,Asia,ASI,2000,0.004
+South Korea,KOR,Asia,ASI,2001,0.005
+South Korea,KOR,Asia,ASI,2002,0.005
+South Korea,KOR,Asia,ASI,2003,0.006
+South Korea,KOR,Asia,ASI,2004,0.009
+South Korea,KOR,Asia,ASI,2005,0.014
+South Korea,KOR,Asia,ASI,2006,0.036
+South Korea,KOR,Asia,ASI,2007,0.081
+South Korea,KOR,Asia,ASI,2008,0.357
+South Korea,KOR,Asia,ASI,2009,0.524
+South Korea,KOR,Asia,ASI,2010,0.65
+South Korea,KOR,Asia,ASI,2011,0.73
+South Korea,KOR,Asia,ASI,2012,1.024
+South Korea,KOR,Asia,ASI,2013,1.555
+South Korea,KOR,Asia,ASI,2014,2.481
+South Korea,KOR,Asia,ASI,2015,3.615
+South Korea,KOR,Asia,ASI,2016,4.502
+South Korea,KOR,Asia,ASI,2017,5.835
+South Korea,KOR,Asia,ASI,2018,8.099
+South Korea,KOR,Asia,ASI,2019,11.952
+South Korea,KOR,Asia,ASI,2020,14.574791
+South Korea,KOR,Asia,ASI,2021,18.160574
+Spain,ESP,Europe,EUR,1996,0.001
+Spain,ESP,Europe,EUR,1997,0.001
+Spain,ESP,Europe,EUR,1998,0.001
+Spain,ESP,Europe,EUR,1999,0.002
+Spain,ESP,Europe,EUR,2000,0.01
+Spain,ESP,Europe,EUR,2001,0.013
+Spain,ESP,Europe,EUR,2002,0.017
+Spain,ESP,Europe,EUR,2003,0.022
+Spain,ESP,Europe,EUR,2004,0.033
+Spain,ESP,Europe,EUR,2005,0.052
+Spain,ESP,Europe,EUR,2006,0.13
+Spain,ESP,Europe,EUR,2007,0.494
+Spain,ESP,Europe,EUR,2008,3.384
+Spain,ESP,Europe,EUR,2009,3.423
+Spain,ESP,Europe,EUR,2010,3.873
+Spain,ESP,Europe,EUR,2011,4.283
+Spain,ESP,Europe,EUR,2012,4.569
+Spain,ESP,Europe,EUR,2013,4.69
+Spain,ESP,Europe,EUR,2014,4.697
+Spain,ESP,Europe,EUR,2015,4.704
+Spain,ESP,Europe,EUR,2016,4.713
+Spain,ESP,Europe,EUR,2017,4.723
+Spain,ESP,Europe,EUR,2018,4.763607
+Spain,ESP,Europe,EUR,2019,8.839253000000001
+Spain,ESP,Europe,EUR,2020,10.285477
+Spain,ESP,Europe,EUR,2021,13.648477000000002
+Sweden,SWE,Europe,EUR,1996,0.002
+Sweden,SWE,Europe,EUR,1997,0.002
+Sweden,SWE,Europe,EUR,1998,0.002
+Sweden,SWE,Europe,EUR,1999,0.003
+Sweden,SWE,Europe,EUR,2000,0.003
+Sweden,SWE,Europe,EUR,2001,0.003
+Sweden,SWE,Europe,EUR,2002,0.003
+Sweden,SWE,Europe,EUR,2003,0.004
+Sweden,SWE,Europe,EUR,2004,0.004
+Sweden,SWE,Europe,EUR,2005,0.004
+Sweden,SWE,Europe,EUR,2006,0.005
+Sweden,SWE,Europe,EUR,2007,0.006
+Sweden,SWE,Europe,EUR,2008,0.008
+Sweden,SWE,Europe,EUR,2009,0.009
+Sweden,SWE,Europe,EUR,2010,0.011
+Sweden,SWE,Europe,EUR,2011,0.012
+Sweden,SWE,Europe,EUR,2012,0.024
+Sweden,SWE,Europe,EUR,2013,0.043
+Sweden,SWE,Europe,EUR,2014,0.06
+Sweden,SWE,Europe,EUR,2015,0.104
+Sweden,SWE,Europe,EUR,2016,0.153
+Sweden,SWE,Europe,EUR,2017,0.244
+Sweden,SWE,Europe,EUR,2018,0.428
+Sweden,SWE,Europe,EUR,2019,0.714
+Sweden,SWE,Europe,EUR,2020,1.107
+Sweden,SWE,Europe,EUR,2021,1.5774
+Switzerland,CHE,Europe,EUR,1996,0.008
+Switzerland,CHE,Europe,EUR,1997,0.01
+Switzerland,CHE,Europe,EUR,1998,0.012
+Switzerland,CHE,Europe,EUR,1999,0.013
+Switzerland,CHE,Europe,EUR,2000,0.016
+Switzerland,CHE,Europe,EUR,2001,0.018
+Switzerland,CHE,Europe,EUR,2002,0.02
+Switzerland,CHE,Europe,EUR,2003,0.022
+Switzerland,CHE,Europe,EUR,2004,0.024
+Switzerland,CHE,Europe,EUR,2005,0.028
+Switzerland,CHE,Europe,EUR,2006,0.03
+Switzerland,CHE,Europe,EUR,2007,0.037
+Switzerland,CHE,Europe,EUR,2008,0.049
+Switzerland,CHE,Europe,EUR,2009,0.079
+Switzerland,CHE,Europe,EUR,2010,0.125
+Switzerland,CHE,Europe,EUR,2011,0.223
+Switzerland,CHE,Europe,EUR,2012,0.437
+Switzerland,CHE,Europe,EUR,2013,0.756
+Switzerland,CHE,Europe,EUR,2014,1.061
+Switzerland,CHE,Europe,EUR,2015,1.394
+Switzerland,CHE,Europe,EUR,2016,1.664
+Switzerland,CHE,Europe,EUR,2017,1.906
+Switzerland,CHE,Europe,EUR,2018,2.173
+Switzerland,CHE,Europe,EUR,2019,2.498
+Switzerland,CHE,Europe,EUR,2020,2.97339
+Switzerland,CHE,Europe,EUR,2021,3.44878
+Taiwan,TWN,Asia,ASI,1996,0.0
+Taiwan,TWN,Asia,ASI,1997,0.0
+Taiwan,TWN,Asia,ASI,1998,0.0
+Taiwan,TWN,Asia,ASI,1999,0.0
+Taiwan,TWN,Asia,ASI,2000,0.0001
+Taiwan,TWN,Asia,ASI,2001,0.0002
+Taiwan,TWN,Asia,ASI,2002,0.00033
+Taiwan,TWN,Asia,ASI,2003,0.00045
+Taiwan,TWN,Asia,ASI,2004,0.00057
+Taiwan,TWN,Asia,ASI,2005,0.00104
+Taiwan,TWN,Asia,ASI,2006,0.00141
+Taiwan,TWN,Asia,ASI,2007,0.00244
+Taiwan,TWN,Asia,ASI,2008,0.00558
+Taiwan,TWN,Asia,ASI,2009,0.00951
+Taiwan,TWN,Asia,ASI,2010,0.034555
+Taiwan,TWN,Asia,ASI,2011,0.129912
+Taiwan,TWN,Asia,ASI,2012,0.231281
+Taiwan,TWN,Asia,ASI,2013,0.4099379999999999
+Taiwan,TWN,Asia,ASI,2014,0.635951
+Taiwan,TWN,Asia,ASI,2015,0.884251
+Taiwan,TWN,Asia,ASI,2016,1.245055
+Taiwan,TWN,Asia,ASI,2017,1.767702
+Taiwan,TWN,Asia,ASI,2018,2.738119
+Taiwan,TWN,Asia,ASI,2019,4.149539
+Taiwan,TWN,Asia,ASI,2020,5.817205
+Taiwan,TWN,Asia,ASI,2021,7.700213
+Thailand,THA,Asia,ASI,1996,0.0
+Thailand,THA,Asia,ASI,1997,0.0
+Thailand,THA,Asia,ASI,1998,0.0
+Thailand,THA,Asia,ASI,1999,0.0
+Thailand,THA,Asia,ASI,2000,0.0
+Thailand,THA,Asia,ASI,2001,0.0
+Thailand,THA,Asia,ASI,2002,0.0
+Thailand,THA,Asia,ASI,2003,0.0
+Thailand,THA,Asia,ASI,2004,0.0
+Thailand,THA,Asia,ASI,2005,0.0
+Thailand,THA,Asia,ASI,2006,0.03041
+Thailand,THA,Asia,ASI,2007,0.03225
+Thailand,THA,Asia,ASI,2008,0.03235
+Thailand,THA,Asia,ASI,2009,0.037
+Thailand,THA,Asia,ASI,2010,0.0486
+Thailand,THA,Asia,ASI,2011,0.0787
+Thailand,THA,Asia,ASI,2012,0.3767
+Thailand,THA,Asia,ASI,2013,0.8235
+Thailand,THA,Asia,ASI,2014,1.2985
+Thailand,THA,Asia,ASI,2015,1.4196
+Thailand,THA,Asia,ASI,2016,2.4461
+Thailand,THA,Asia,ASI,2017,2.6972600000000004
+Thailand,THA,Asia,ASI,2018,2.96244
+Thailand,THA,Asia,ASI,2019,2.98262
+Thailand,THA,Asia,ASI,2020,2.98262
+Thailand,THA,Asia,ASI,2021,3.04362
+Turkey,TUR,Asia,ASI,1996,0.0
+Turkey,TUR,Asia,ASI,1997,0.0
+Turkey,TUR,Asia,ASI,1998,0.0
+Turkey,TUR,Asia,ASI,1999,0.0
+Turkey,TUR,Asia,ASI,2000,0.0001
+Turkey,TUR,Asia,ASI,2001,0.0003
+Turkey,TUR,Asia,ASI,2002,0.0006
+Turkey,TUR,Asia,ASI,2003,0.001
+Turkey,TUR,Asia,ASI,2004,0.0015
+Turkey,TUR,Asia,ASI,2005,0.002
+Turkey,TUR,Asia,ASI,2006,0.0025
+Turkey,TUR,Asia,ASI,2007,0.003
+Turkey,TUR,Asia,ASI,2008,0.0037
+Turkey,TUR,Asia,ASI,2009,0.0047
+Turkey,TUR,Asia,ASI,2010,0.0057
+Turkey,TUR,Asia,ASI,2011,0.0067
+Turkey,TUR,Asia,ASI,2012,0.0117
+Turkey,TUR,Asia,ASI,2013,0.0177
+Turkey,TUR,Asia,ASI,2014,0.04
+Turkey,TUR,Asia,ASI,2015,0.249
+Turkey,TUR,Asia,ASI,2016,0.833
+Turkey,TUR,Asia,ASI,2017,3.4207
+Turkey,TUR,Asia,ASI,2018,5.062608
+Turkey,TUR,Asia,ASI,2019,5.995155
+Turkey,TUR,Asia,ASI,2020,6.667355
+Turkey,TUR,Asia,ASI,2021,7.815555000000001
+Ukraine,UKR,Europe,EUR,1996,0.0
+Ukraine,UKR,Europe,EUR,1997,0.0
+Ukraine,UKR,Europe,EUR,1998,0.0
+Ukraine,UKR,Europe,EUR,1999,0.0
+Ukraine,UKR,Europe,EUR,2000,0.0
+Ukraine,UKR,Europe,EUR,2001,0.0
+Ukraine,UKR,Europe,EUR,2002,0.0
+Ukraine,UKR,Europe,EUR,2003,0.0
+Ukraine,UKR,Europe,EUR,2004,0.0
+Ukraine,UKR,Europe,EUR,2005,0.0
+Ukraine,UKR,Europe,EUR,2006,0.0
+Ukraine,UKR,Europe,EUR,2007,0.0
+Ukraine,UKR,Europe,EUR,2008,0.0
+Ukraine,UKR,Europe,EUR,2009,0.0
+Ukraine,UKR,Europe,EUR,2010,0.0025
+Ukraine,UKR,Europe,EUR,2011,0.1882
+Ukraine,UKR,Europe,EUR,2012,0.3716
+Ukraine,UKR,Europe,EUR,2013,0.7484
+Ukraine,UKR,Europe,EUR,2014,0.8191
+Ukraine,UKR,Europe,EUR,2015,0.8412000000000001
+Ukraine,UKR,Europe,EUR,2016,0.9547
+Ukraine,UKR,Europe,EUR,2017,1.2
+Ukraine,UKR,Europe,EUR,2018,2.002688
+Ukraine,UKR,Europe,EUR,2019,5.935688
+Ukraine,UKR,Europe,EUR,2020,7.331
+Ukraine,UKR,Europe,EUR,2021,8.062
+United Arab Emirates,ARE,Asia,ASI,1996,0.0
+United Arab Emirates,ARE,Asia,ASI,1997,0.0
+United Arab Emirates,ARE,Asia,ASI,1998,0.0
+United Arab Emirates,ARE,Asia,ASI,1999,0.0
+United Arab Emirates,ARE,Asia,ASI,2000,0.0
+United Arab Emirates,ARE,Asia,ASI,2001,0.0
+United Arab Emirates,ARE,Asia,ASI,2002,0.0
+United Arab Emirates,ARE,Asia,ASI,2003,0.0
+United Arab Emirates,ARE,Asia,ASI,2004,0.0
+United Arab Emirates,ARE,Asia,ASI,2005,0.0
+United Arab Emirates,ARE,Asia,ASI,2006,0.0
+United Arab Emirates,ARE,Asia,ASI,2007,0.0
+United Arab Emirates,ARE,Asia,ASI,2008,0.0
+United Arab Emirates,ARE,Asia,ASI,2009,0.010076
+United Arab Emirates,ARE,Asia,ASI,2010,0.010826
+United Arab Emirates,ARE,Asia,ASI,2011,0.012751
+United Arab Emirates,ARE,Asia,ASI,2012,0.0132059999999999
+United Arab Emirates,ARE,Asia,ASI,2013,0.025802
+United Arab Emirates,ARE,Asia,ASI,2014,0.033171
+United Arab Emirates,ARE,Asia,ASI,2015,0.033406
+United Arab Emirates,ARE,Asia,ASI,2016,0.040406
+United Arab Emirates,ARE,Asia,ASI,2017,0.255036
+United Arab Emirates,ARE,Asia,ASI,2018,0.498305
+United Arab Emirates,ARE,Asia,ASI,2019,1.81787
+United Arab Emirates,ARE,Asia,ASI,2020,2.205397
+United Arab Emirates,ARE,Asia,ASI,2021,2.605047
+United Kingdom,GBR,Europe,EUR,1996,0.0002
+United Kingdom,GBR,Europe,EUR,1997,0.0004
+United Kingdom,GBR,Europe,EUR,1998,0.0005
+United Kingdom,GBR,Europe,EUR,1999,0.0009
+United Kingdom,GBR,Europe,EUR,2000,0.002
+United Kingdom,GBR,Europe,EUR,2001,0.003
+United Kingdom,GBR,Europe,EUR,2002,0.004
+United Kingdom,GBR,Europe,EUR,2003,0.006
+United Kingdom,GBR,Europe,EUR,2004,0.008
+United Kingdom,GBR,Europe,EUR,2005,0.011
+United Kingdom,GBR,Europe,EUR,2006,0.014
+United Kingdom,GBR,Europe,EUR,2007,0.018
+United Kingdom,GBR,Europe,EUR,2008,0.023
+United Kingdom,GBR,Europe,EUR,2009,0.027
+United Kingdom,GBR,Europe,EUR,2010,0.095
+United Kingdom,GBR,Europe,EUR,2011,1.0
+United Kingdom,GBR,Europe,EUR,2012,1.753
+United Kingdom,GBR,Europe,EUR,2013,2.9370000000000003
+United Kingdom,GBR,Europe,EUR,2014,5.5280000000000005
+United Kingdom,GBR,Europe,EUR,2015,9.601219
+United Kingdom,GBR,Europe,EUR,2016,11.914
+United Kingdom,GBR,Europe,EUR,2017,12.76
+United Kingdom,GBR,Europe,EUR,2018,13.073
+United Kingdom,GBR,Europe,EUR,2019,13.346
+United Kingdom,GBR,Europe,EUR,2020,13.46248
+United Kingdom,GBR,Europe,EUR,2021,13.689
+United States,USA,America,AME,1996,0.0139
+United States,USA,America,AME,1997,0.0146
+United States,USA,America,AME,1998,0.0152
+United States,USA,America,AME,1999,0.0166
+United States,USA,America,AME,2000,0.176
+United States,USA,America,AME,2001,0.213
+United States,USA,America,AME,2002,0.255
+United States,USA,America,AME,2003,0.293
+United States,USA,America,AME,2004,0.363
+United States,USA,America,AME,2005,0.493
+United States,USA,America,AME,2006,0.6980000000000001
+United States,USA,America,AME,2007,0.974
+United States,USA,America,AME,2008,1.153
+United States,USA,America,AME,2009,1.614
+United States,USA,America,AME,2010,2.9090000000000003
+United States,USA,America,AME,2011,5.172
+United States,USA,America,AME,2012,8.137
+United States,USA,America,AME,2013,11.759
+United States,USA,America,AME,2014,15.984
+United States,USA,America,AME,2015,21.684
+United States,USA,America,AME,2016,32.958
+United States,USA,America,AME,2017,41.357
+United States,USA,America,AME,2018,49.812
+United States,USA,America,AME,2019,59.068
+United States,USA,America,AME,2020,73.8137
+United States,USA,America,AME,2021,93.713016
+Vietnam,VNM,Asia,ASI,2000,2e-06
+Vietnam,VNM,Asia,ASI,2001,0.000108
+Vietnam,VNM,Asia,ASI,2002,0.000236
+Vietnam,VNM,Asia,ASI,2003,0.000406
+Vietnam,VNM,Asia,ASI,2004,0.000747
+Vietnam,VNM,Asia,ASI,2005,0.001885
+Vietnam,VNM,Asia,ASI,2006,0.003424
+Vietnam,VNM,Asia,ASI,2007,0.003424
+Vietnam,VNM,Asia,ASI,2008,0.003424
+Vietnam,VNM,Asia,ASI,2009,0.003515
+Vietnam,VNM,Asia,ASI,2010,0.004518
+Vietnam,VNM,Asia,ASI,2011,0.004518
+Vietnam,VNM,Asia,ASI,2012,0.004518
+Vietnam,VNM,Asia,ASI,2013,0.004518
+Vietnam,VNM,Asia,ASI,2014,0.00529
+Vietnam,VNM,Asia,ASI,2015,0.00529
+Vietnam,VNM,Asia,ASI,2016,0.00529
+Vietnam,VNM,Asia,ASI,2017,0.007992
+Vietnam,VNM,Asia,ASI,2018,0.104992
+Vietnam,VNM,Asia,ASI,2019,4.99349
+Vietnam,VNM,Asia,ASI,2020,16.660490000000003
+Vietnam,VNM,Asia,ASI,2021,16.660490000000003

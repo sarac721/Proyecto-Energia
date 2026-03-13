@@ -1,0 +1,130 @@
+
+<div class="container-fluid hv-100  d-flex flex-column p-5 justify-content-center align-items-center ">
+
+  <div class="card shadow-lg p-4 rounded-4 energy-card">
+
+    <h3 class="text-center mb-4 fw-bold " style="color:#F98638 ">
+      Energy Data Dashboard
+    </h3>
+
+    <!-- FILTROS -->
+    <div class="row g-3 mb-4">
+
+      <div class="col-md-4">
+        <label class="form-label">Country</label>
+        <select class="form-select"
+                [(ngModel)]="selectedCountry"
+                (change)="filterData()">
+          <option value="">Select country</option>
+          <option *ngFor="let c of countries" [value]="c">
+            {{ c }}
+          </option>
+        </select>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Energy Type</label>
+        <select class="form-select"
+                [(ngModel)]="selectedEnergyType"
+                (change)="filterData()">
+          <option value="">Select energy type</option>
+          <option *ngFor="let e of energyTypes" [value]="e">
+            {{ e }}
+          </option>
+        </select>
+      </div>
+
+      <div class="col-md-4">
+        <label class="form-label">Year</label>
+        <select class="form-select"
+                [(ngModel)]="selectedYear"
+                (change)="filterData()">
+          <option value="">Select year</option>
+          <option *ngFor="let y of years" [value]="y">
+            {{ y }}
+          </option>
+        </select>
+      </div>
+      
+      
+    </div>
+   </div>
+    <hr>
+  <div class="card shadow-lg p-4 rounded-4 energy-card">
+
+  <div *ngIf="filteredData.length > 0">
+
+    <h5 class="mb-3 text-secondary">Results</h5>
+
+    <div class="row">
+
+      <!-- LADO IZQUIERDO (TABLA) -->
+      <div class="col-md-7">
+
+        <div class="table-responsive">
+          <table class="table table-hover table-bordered align-middle">
+            <thead class="table-primary text-center">
+              <tr>
+                <th>Country</th>
+                <th>Type</th>
+                <th>Year</th>
+                <th>Production</th>
+                <th>Consumption</th>
+                <th>Capacity</th>
+                <th>Share %</th>
+              </tr>
+            </thead>
+
+            <tbody>
+              <tr *ngFor="let item of filteredData" class="text-center">
+                <td>{{ item.country }}</td>
+                <td>{{ item.energyType }}</td>
+                <td>{{ item.year }}</td>
+                <td>{{ item.production }}</td>
+                <td>{{ item.consumption }}</td>
+                <td>{{ item.capacity }}</td>
+                <td>{{ item.sharePercentage }}</td>
+              </tr>
+            </tbody>
+
+          </table>
+        </div>
+
+      </div>
+
+      <!-- LADO DERECHO (GRÁFICAS) -->
+      <div class="col-md-5">
+
+        <div class="p-3 border rounded bg-light text-center">
+
+          <h6 class="text-muted">Charts</h6>
+
+          <!-- ApexCharts -->
+             <apx-chart
+               [series]="chartOptions.series"
+               [chart]="chartOptions.chart"
+               [xaxis]="chartOptions.xaxis"
+               [title]="chartOptions.title">
+              </apx-chart>
+
+        </div>
+
+      </div>
+
+    </div>
+
+    <div class="mt-3 text-end">
+      <span class="badge bg-success fs-6">
+        Avg Production: {{ getAverageProduction() | number:'1.2-2' }}
+      </span>
+    </div>
+
+  </div>
+
+  <div *ngIf="filteredData.length === 0" class="text-center text-muted mt-3">
+    No data selected
+  </div>
+
+</div>
+  
+</div>

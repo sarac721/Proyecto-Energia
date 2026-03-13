@@ -1,0 +1,11 @@
+<div class="card shadow-sm border-0 mb-4">
+  <div class="card-body">
+    <label class="form-label fw-bold">Seleccionar Año de Análisis</label>
+    <select class="form-select" (change)="onYearChange($event)">
+      <option value="" disabled selected>Seleccione un año...</option>
+      @for (y of years; track y) {
+        <option [value]="y">{{ y }}</option>
+      }
+    </select>
+  </div>
+</div>

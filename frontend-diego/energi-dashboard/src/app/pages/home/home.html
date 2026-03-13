@@ -1,0 +1,146 @@
+<div class="container py-5">
+  <div class="p-5 mb-5 bg-light rounded-4 border shadow-sm text-center">
+    <div class="container-fluid py-2">
+      <h1 class="display-4 fw-bold text-primary mb-3">Buscador Global de Energía</h1>
+      <p class="mx-auto col-lg-10 fs-4 text-secondary">
+        Consulta la disponibilidad de datos de transición energética por país de forma clara y sencilla.
+      </p>
+    </div>
+  </div>
+
+  <div class="row justify-content-center">
+    <div class="col-lg-10">
+      <div class="card shadow border-0 rounded-4 overflow-hidden">
+        <div class="card-header bg-white py-4 border-bottom-0">
+          <h3 class="mb-0 text-dark fw-bold px-3">
+            <i class="bi bi-search text-primary me-2"></i> Explorar Base de Datos
+          </h3>
+        </div>
+        
+        <div class="card-body p-4 p-md-5 pt-0">
+          <div class="row g-4 mb-5">
+            <div class="col-md-6">
+              <label class="form-label fs-5 fw-bold text-muted mb-2">Región Histórica</label>
+              <select class="form-select form-select-lg fs-5 py-3 border-2 shadow-sm" 
+                      [(ngModel)]="selectedRegion" 
+                      (change)="onRegionChange()"> 
+                <option value="All">Todas las regiones</option>
+                @for (r of regiones; track r) {
+                  <option [value]="r">{{ r }}</option>
+                }
+              </select>
+            </div>
+
+            <div class="col-md-6">
+              <label class="form-label fs-5 fw-bold text-muted mb-2">Tipo de Fuente</label>
+              <select class="form-select form-select-lg fs-5 py-3 border-2 shadow-sm" [(ngModel)]="selectedType">
+                <option value="All">Todas las fuentes</option>
+                @for (t of tiposEnergia; track t) {
+                  <option [value]="t">{{ t }}</option>
+                }
+              </select>
+            </div>
+          </div>
+
+          <div class="mb-4">
+            <label class="form-label fs-5 fw-bold text-muted mb-2">Buscar País</label>
+            <div class="input-group input-group-lg shadow-sm">
+              <span class="input-group-text bg-white border-2 border-end-0"><i class="bi bi-geo-alt fs-4 text-primary"></i></span>
+              <input type="text" 
+                     class="form-control form-control-lg fs-4 py-3 border-2 border-start-0" 
+                     placeholder="Escribe el nombre de un país..." 
+                     [(ngModel)]="searchText">
+            </div>
+          </div>
+          
+          <div class="list-group shadow-sm border rounded-3 overflow-auto" style="max-height: 400px;">
+            @for (pais of paisesFiltrados; track pais) {
+              <button type="button" 
+                      class="list-group-item list-group-item-action py-3 px-4 d-flex justify-content-between align-items-center fs-5"
+                      [class.active]="paisSeleccionado === pais"
+                      (click)="seleccionarPais(pais)">
+                
+                <span [class.fw-bold]="paisSeleccionado === pais">{{ pais }}</span>
+
+                @if (paisSeleccionado === pais) {
+                  <span class="badge rounded-pill bg-light text-primary px-3 py-2 border shadow-sm">
+                    <i class="bi bi-check-lg"></i> Seleccionado
+                  </span>
+                } @else {
+                  <span class="badge rounded-pill bg-success-subtle text-success px-3 py-2 border border-success">
+                    Disponible
+                  </span>
+                }
+              </button>
+            } @empty {
+              <div class="alert alert-warning fs-5 p-4 border-2 m-3">
+                <i class="bi bi-exclamation-triangle-fill me-2"></i> No se encontraron resultados para su búsqueda.
+              </div>
+            }
+          </div>
+
+          @if (paisSeleccionado) {
+            <div class="mt-5 p-4 bg-primary bg-opacity-10 border border-primary rounded-4 text-center">
+              <h4 class="text-primary mb-0 fw-bold">
+                <i class="bi bi-check-circle-fill me-2"></i> País fijado para análisis: {{ paisSeleccionado }}
+              </h4>
+              <p class="text-muted mb-0 mt-2 fs-5">Desliza hacia abajo para ver las gráficas de producción.</p>
+            </div>
+          }
+        </div>
+      </div>
+
+      @if (paisSeleccionado) {
+        <div class="row mt-5 g-4 animate__animated animate__fadeIn">
+          <div class="col-12">
+            <div class="card shadow border-0 rounded-4 p-4">
+              <h3 class="fw-bold text-dark mb-4">Tendencia de Energía: {{ paisSeleccionado }}</h3>
+              @if (countryChart && countryChart.series) {
+                <apx-chart
+                  [series]="countryChart.series"
+                  [chart]="countryChart.chart"
+                  [xaxis]="countryChart.xaxis"
+                  [stroke]="countryChart.stroke"
+                  [title]="countryChart.title"
+                  [dataLabels]="{ enabled: false }"
+                  [colors]="['#0d6efd', '#dc3545']">
+                </apx-chart>
+              } @else {
+                <div class="text-center p-5">
+                  <div class="spinner-border text-primary mb-3"></div>
+                  <p class="text-muted">Obteniendo datos históricos de consumo y producción...</p>
+                </div>
+              }
+            </div>
+          </div>
+
+          <div class="col-12">
+            <div class="card shadow border-0 rounded-4 p-4">
+              <h4 class="fw-bold text-muted mb-4">Capacidad Instalada (GW)</h4>
+              @if (capacityChart && capacityChart.series) {
+                <apx-chart
+                  [series]="capacityChart.series"
+                  [chart]="capacityChart.chart"
+                  [xaxis]="capacityChart.xaxis"
+                  [title]="capacityChart.title"
+                  [dataLabels]="{ enabled: false }"
+                  [colors]="['#198754']">
+                </apx-chart>
+              } @else {
+                <div class="text-center p-5">
+                   <p class="small text-muted">Cargando capacidad...</p>
+                </div>
+              }
+              <div class="mt-3 p-3 bg-light rounded-3">
+                <p class="small text-muted mb-0">
+                  <i class="bi bi-info-circle me-1"></i>
+                  Nota: Los datos reflejan el total de fuentes renovables disponibles en el periodo.
+                </p>
+              </div>
+            </div>
+          </div>
+        </div>
+      }
+      </div>
+  </div>
+</div>

@@ -1,0 +1,73 @@
+<div class="container-fluid vh-100">
+
+  <div class="row h-100">
+
+    <div class="col-md-6 d-none d-md-flex  text-white 
+                align-items-center justify-content-center rounded-4" style="background-color: #a1bb52;">
+
+      <div class="text-center p-4">
+        <img src="DrawKit Vector Illustration Ecology & Environment (1).png" 
+        alt="register image"
+        class="img-fluid p-1"
+        style="max-height: 450px;">
+        
+      </div>
+
+    </div>
+
+   
+    <div class="col-12 col-md-6 d-flex 
+                align-items-center justify-content-center" >
+
+      <div class="card shadow p-4 w-100 rounded-4" style="max-width: 450px ">
+
+        <h3 class="text-center mb-4" style="color: #F98638">Create Account</h3>
+
+        <form [formGroup]="registerForm" (ngSubmit)="register()">
+
+          <input
+            type="text"
+            formControlName="username"
+            class="form-control mb-3"
+            placeholder="Username">
+
+          <input
+            type="email"
+            formControlName="email"
+            class="form-control mb-3"
+            placeholder="Email">
+
+          <input
+            type="password"
+            formControlName="password"
+            class="form-control mb-3"
+            placeholder="Password">
+
+          <select
+            class="form-select mb-3"
+            formControlName="role">
+
+            <option value="USER">User</option>
+            <option value="ADMIN">Admin</option>
+
+          </select>
+
+          <button class="btn w-100" style="background-color: #BBB652; color: white;">
+            Register
+          </button>
+
+        </form>
+
+        <div class="text-center mt-3">
+          <span>Already have an account?</span>
+          <a routerLink="/login" class="text-decoration-none ms-1">
+            Login
+          </a>
+        </div>
+
+      </div>
+
+    </div>
+
+  </div>
+</div>

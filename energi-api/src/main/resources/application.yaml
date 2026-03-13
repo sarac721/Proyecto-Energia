@@ -1,0 +1,25 @@
+spring:
+  application:
+    name: TalentoTechEnergy
+
+  datasource:
+    url: jdbc:postgresql://localhost:5432/talentotech_energy_db
+    username: postgres
+    password: Lara25postgres*
+    driver-class-name: org.postgresql.Driver
+
+  security:
+    user:
+      name: admin
+      password: 654321
+
+  jpa:
+    hibernate:
+      ddl-auto: update
+    show-sql: true
+    properties:
+      hibernate:
+        format_sql: true
+
+server:
+  port: 8081
